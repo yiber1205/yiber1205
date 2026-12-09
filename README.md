@@ -1,16 +1,51 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**yiber1205/yiber1205** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="100%" alt="Yiber Esteban Doncel Zapata" src="https://capsule-render.vercel.app/api?type=waving&color=0:b8a6ff,100:242035&height=200&section=header&text=Yiber%20Doncel&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-Here are some ideas to get you started:
+<img alt="Desarrollador de software en formación" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=B8A6FF&center=true&vCenter=true&width=480&lines=Desarrollador+en+formaci%C3%B3n;Estudiante+de+ADSO;Aprendiendo+y+creando+cada+d%C3%ADa"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🇨🇴 Colombia · Desarrollo web · Aprendizaje continuo
+
+![Visitas](https://komarev.com/ghpvc/?username=yiber1205&color=b8a6ff&style=flat-square&label=Visitas)
+
+</div>
+
+## 👨‍💻 Sobre mí
+
+Soy **Yiber Esteban Doncel Zapata**, estudiante de Análisis y Desarrollo de Software (ADSO). Me interesa crear aplicaciones web funcionales, mejorar mis habilidades de programación y transformar lo aprendido en proyectos reales.
+
+## 🛠️ Tecnologías y herramientas
+
+<div align="center">
+<img alt="HTML, CSS, JavaScript, Git, GitHub y VS Code" src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark"/>
+</div>
+
+## 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Demo |
+| --- | --- | --- |
+| [Calculadora sencilla](https://github.com/yiber1205/Calculadora-Sencilla) | Operaciones aritméticas básicas | [Abrir](https://yiber1205.github.io/Calculadora-Sencilla/) |
+| [MathLab](https://github.com/yiber1205/Calculadora-Matematica) | Diez operaciones matemáticas con procedimientos | [Abrir](https://yiber1205.github.io/Calculadora-Matematica/) |
+| [Brazilian Jiu-Jitsu](https://github.com/yiber1205/Pagina-Web-Brazilian-Jiu-Jitsu-Proyecto-ADSO-HTML-) | Mi primera web: historia y técnicas de BJJ | [Abrir](https://yiber1205.github.io/Pagina-Web-Brazilian-Jiu-Jitsu-Proyecto-ADSO-HTML-/) |
+
+## 📊 Mi actividad
+
+<div align="center">
+<img alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=yiber1205&show_icons=true&theme=transparent&title_color=b8a6ff&icon_color=b8a6ff"/>
+<img alt="Lenguajes más utilizados" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yiber1205&layout=compact&theme=transparent&title_color=b8a6ff"/>
+</div>
+
+## 🐍 Mis contribuciones
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yiber1205/yiber1205/output/github-contribution-grid-snake-dark.svg"/>
+  <img alt="Animación de mis contribuciones" src="https://raw.githubusercontent.com/yiber1205/yiber1205/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+<div align="center">
+
+**Aprendiendo, creando y mejorando cada día.**
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:b8a6ff,100:242035&height=100&section=footer"/>
+
+</div>
