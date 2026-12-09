@@ -22,7 +22,7 @@ Soy **Yiber Esteban Doncel Zapata**, estudiante de Análisis y Desarrollo de Sof
 
 ## 🌐 Mi portafolio profesional
 
-[**Visitar mi portafolio web**](https://yiber1205.github.io/Pagina-perfil-personal/) · [Código fuente](https://github.com/yiber1205/Pagina-perfil-personal)
+[**Visitar mi portafolio web**](https://yiber1205.github.io/Portafolio-Personal/) · [Código fuente](https://github.com/yiber1205/Portafolio-Personal)
 
 ## 🚀 Proyectos destacados
 
