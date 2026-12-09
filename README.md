@@ -31,8 +31,8 @@ Soy **Yiber Esteban Doncel Zapata**, estudiante de Análisis y Desarrollo de Sof
 ## 📊 Mi actividad
 
 <div align="center">
-<img alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=yiber1205&show_icons=true&theme=transparent&title_color=b8a6ff&icon_color=b8a6ff"/>
-<img alt="Lenguajes más utilizados" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yiber1205&layout=compact&theme=transparent&title_color=b8a6ff"/>
+<img alt="Estadísticas de GitHub" src="https://raw.githubusercontent.com/yiber1205/yiber1205/output/stats.svg"/>
+<img alt="Lenguajes más utilizados" src="https://raw.githubusercontent.com/yiber1205/yiber1205/output/languages.svg"/>
 </div>
 
 ## 🐍 Mis contribuciones
